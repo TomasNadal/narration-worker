@@ -1,0 +1,16 @@
+{
+  "client_id": "https://tomasnadal.github.io/narration-worker/narration-worker.json",
+  "client_name": "Concept videos narration",
+  "redirect_uris": [
+    "http://localhost:43117/callback"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "none",
+  "scope": "text_to_speech flows"
+}
